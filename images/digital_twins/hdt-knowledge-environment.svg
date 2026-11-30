@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">The Heritage Digital Twin as an evolving knowledge environment</title>
+<desc id="desc">Digital representations and semantic knowledge production connect a heritage entity to its digital twin. Research, interpretation and reuse feed new documentation and knowledge back into the twin's development.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#00348A"/></marker><style>text{font-family:Roboto,Arial,sans-serif;fill:#17283b;text-anchor:middle} .heading{font-size:25px;font-weight:700} .detail{font-size:20px;font-weight:400} .feedback{font-size:18px;fill:#00348A} .edge{fill:none;stroke:#00348A;stroke-width:2;marker-end:url(#arrow)} .box{stroke-width:2;rx:8}</style></defs>
+<rect width="1200" height="600" fill="white"/>
+<rect class="box" x="370" y="22" width="460" height="86" fill="#EDF3F9" stroke="#00348A"/>
+<text class="heading" x="600" y="56">Heritage entity</text><text class="detail" x="600" y="84">Tangible and intangible aspects</text>
+<path class="edge" d="M600 108 V126 H330 V150"/><path class="edge" d="M600 126 H870 V150"/>
+<rect class="box" x="100" y="152" width="460" height="120" fill="#EAF5FA" stroke="#007CBB"/>
+<text class="heading" x="330" y="185">Digital representations</text><text class="detail" x="330" y="219">Photographs · Documents</text><text class="detail" x="330" y="246">Models · Measurements</text>
+<rect class="box" x="640" y="152" width="460" height="120" fill="#EAF5EF" stroke="#00843A"/>
+<text class="heading" x="870" y="185">Semantic knowledge production</text><text class="detail" x="870" y="219">Entities · Assertions · Relationships</text><text class="detail" x="870" y="246">Evidence · Human review · Provenance</text>
+<path class="edge" d="M330 272 V300 H600 V326"/><path d="M870 272 V300 H600" fill="none" stroke="#00348A" stroke-width="2"/>
+<rect class="box" x="300" y="328" width="600" height="94" fill="#E9EFF7" stroke="#00348A"/>
+<text class="heading" x="600" y="365">Heritage Digital Twin</text><text class="detail" x="600" y="395">Integrated and maintainable heritage knowledge</text>
+<path class="edge" d="M600 422 V466"/>
+<rect class="box" x="300" y="468" width="600" height="70" fill="#F2F7FA" stroke="#007CBB"/>
+<text class="heading" x="600" y="511">Research · Interpretation · Reuse</text>
+<path class="edge" stroke-dasharray="7 6" d="M300 503 H45 V212 H98"/><path class="edge" stroke-dasharray="7 6" d="M900 503 H1155 V212 H1102"/>
+<text class="feedback" x="171" y="486">New documentation</text><text class="feedback" x="1027" y="486">New knowledge</text>
+</svg>

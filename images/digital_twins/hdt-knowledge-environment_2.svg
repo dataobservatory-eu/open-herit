@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">The Heritage Digital Twin as an evolving knowledge environment</title><desc id="desc">Digital representations and semantic knowledge production contribute to a heritage digital twin. Research, interpretation and reuse feed back into both activities.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#00348A"/></marker></defs>
+<rect width="1200" height="600" fill="white"/>
+<g fill="none" stroke="#00348A" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)">
+<path d="M600 108V130H325V153"/><path d="M600 130H875V153"/>
+<path d="M325 273V302H600V330"/><path d="M875 273V302H600" marker-end="none"/>
+<path d="M600 424V475"/>
+<path d="M310 513H40V213H85" stroke-dasharray="8 7"/><path d="M890 513H1160V213H1115" stroke-dasharray="8 7"/>
+</g>
+<g font-family="Roboto, Arial, sans-serif" text-anchor="middle" fill="#00348A" font-size="23">
+<rect x="350" y="22" width="500" height="86" rx="8" fill="#E9EFF7" stroke="#00348A" stroke-width="2"/>
+<text x="600" y="56" font-size="28" font-weight="700">Heritage entity</text><text x="600" y="86">Tangible and intangible aspects</text>
+<rect x="86" y="154" width="478" height="119" rx="8" fill="#EAF5FA" stroke="#007CBB" stroke-width="2"/>
+<text x="325" y="195" font-size="27" font-weight="700">Digital representations</text><text x="325" y="230">Photographs · Documents · Models</text>
+<rect x="636" y="154" width="478" height="119" rx="8" fill="#EAF5EF" stroke="#00843A" stroke-width="2"/>
+<text x="875" y="195" font-size="27" font-weight="700" fill="#00843A">Semantic knowledge production</text><text x="875" y="230" fill="#17432B">Assertions · Review · Provenance</text>
+<rect x="300" y="331" width="600" height="93" rx="8" fill="#E9EFF7" stroke="#00348A" stroke-width="2"/>
+<text x="600" y="369" font-size="28" font-weight="700">Heritage Digital Twin</text><text x="600" y="400">Integrated and maintainable heritage knowledge</text>
+<rect x="310" y="476" width="580" height="74" rx="8" fill="#E9EFF7" stroke="#00348A" stroke-width="2"/>
+<text x="600" y="522" font-size="27" font-weight="700">Research · Interpretation · Reuse</text>
+</g></svg>
