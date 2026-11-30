@@ -1,14 +1,28 @@
 ---
 title: About
-description: About the OPEN-HERIT project
+title-block: false
 image: about.png
-about:
-  template: trestles
-  image: about.png
+page-layout: full
 ---
 
-OPEN-HERIT is a capacity-building initiative helping small and medium-sized cultural heritage institutions, particularly open-air museums and regional heritage organisations, engage with the [European Collaborative Cloud for Cultural Heritage](https://www.echoes-eccch.eu/) (ECCCH) being developed by ECHOES.
+<style>
+#title-block-header {
+  display: none !important;
+}
+</style>
 
-Building on the outcomes of the RETOLD project, OPEN-HERIT addresses a significant gap between existing heritage documentation practices and emerging European digital infrastructures. Many institutions already document historic buildings, traditional crafts, cultural landscapes and intangible heritage but lack the technical knowledge and organisational capacity to adopt semantic standards and interoperability frameworks.
+:::: {.columns}
 
-The project is implemented by [EXARC](https://www.exarc.org/) as a cultural heritage dissemination partner and [Reprex](https://reprex.nl/) as a technology supplier, with sectoral outreach through [AEOM](https://theaeom.org/) and EXARC.
+::: {.column width="40%"}
+![](open-herit-bordered-2.png){width=100%}
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="55%"}
+`OPEN-HERIT` is a capacity-building initiative designed to help small and medium-sized cultural heritage institutions, particularly open-air museums and regional heritage organisations, engage with the Cultural Heritage Cloud being developed by [ECHOES](https://www.echoes-eccch.eu/) (European Collaborative Cloud for Cultural Heritage, ECCCH). Building on the outcomes of the earlier RETOLD project, and REPREX's technology and open-air museum data developed in `FinFAIR`, another ECHOES project, OPEN-HERIT addresses a significant gap: while many institutions already document historic buildings, traditional crafts, cultural landscapes, intangible heritage, and other heritage assets, they often lack the technical knowledge and organisational capacity needed to align their existing documentation practices with emerging European digital infrastructures, semantic standards, and interoperability frameworks.
+
+Led by [EXARC](https://retold.eu/eccch/open-herit) in a Consortium with [REPREX](https://reprex.nl/) and sectoral outreach through AEOM and EXARC.
+:::
+::::
