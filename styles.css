@@ -1,0 +1,13 @@
+.navbar { min-height: 72px; }
+.navbar-brand { font-weight: 800; }
+.navbar-nav { gap: 1.4rem; }
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #F2C230 !important;
+}
+a {
+  color: #D4A017;
+}
+.quarto-grid-item { border: 0 !important; }
+.quarto-grid-item .card-img-top { border-radius: 8px; object-fit: cover; }
+.quarto-grid-item .card-title { font-weight: 600; }
