@@ -16,12 +16,16 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: sections/technology.qmd
-        text: Resources
-      - href: sections/partners.qmd
-        text: Partners
       - href: sections/about.qmd
         text: About
+      - href: sections/technology.qmd
+        text: Technology
+      - href: sections/partners.qmd
+        text: Partners
+    right:
+      - icon: github
+        text: GitHub
+        href: https://github.com/dataobservatory-eu/open-herit
 
 format:
   html:
