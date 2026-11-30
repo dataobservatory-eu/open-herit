@@ -6,6 +6,7 @@ project:
     - "sections/partners/*.qmd"
   resources:
     - "images/**"
+    - "tutorials/**"
 
 website:
   title: OPEN-HERIT

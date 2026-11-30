@@ -1,10 +1,14 @@
 ---
 title: About
-description: Trestles template
-image: about.svg
+description: About the OPEN-HERIT project
+image: about.png
 about:
   template: trestles
-  image: about.svg
+  image: about.png
 ---
 
-Describe the project here.
+OPEN-HERIT is a capacity-building initiative helping small and medium-sized cultural heritage institutions, particularly open-air museums and regional heritage organisations, engage with the [European Collaborative Cloud for Cultural Heritage](https://www.echoes-eccch.eu/) (ECCCH) being developed by ECHOES.
+
+Building on the outcomes of the RETOLD project, OPEN-HERIT addresses a significant gap between existing heritage documentation practices and emerging European digital infrastructures. Many institutions already document historic buildings, traditional crafts, cultural landscapes and intangible heritage but lack the technical knowledge and organisational capacity to adopt semantic standards and interoperability frameworks.
+
+The project is implemented by [EXARC](https://www.exarc.org/) as a cultural heritage dissemination partner and [Reprex](https://reprex.nl/) as a technology supplier, with sectoral outreach through [AEOM](https://theaeom.org/) and EXARC.

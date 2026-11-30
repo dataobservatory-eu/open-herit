@@ -1,5 +1,6 @@
 ---
 title: Resources
+image: technology.png
 page-layout: custom
 ---
 

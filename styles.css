@@ -9,5 +9,10 @@ a {
   color: #D4A017;
 }
 .quarto-grid-item { border: 0 !important; }
-.quarto-grid-item .card-img-top { border-radius: 8px; object-fit: cover; }
+.quarto-grid-item .card-img-top {
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #c5cdd3;
+  box-sizing: border-box;
+}
 .quarto-grid-item .card-title { font-weight: 600; }

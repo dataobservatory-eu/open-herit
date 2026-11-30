@@ -1,20 +1,95 @@
 ---
-title: Resources
+pagetitle: Resources
 format:
   revealjs:
     width: 1600
     height: 900
     title-slide: false
     slide-number: false
+    slide-level: 2
+    css: presentation.css
+    include-in-header:
+      text: |
+        <style>
+        .reveal .resource-slide h3 {
+          color: #243746;
+          font-size: 0.9em;
+          margin-top: 0.7em;
+          margin-bottom: 0.2em;
+        }
+
+        .reveal .resource-slide p {
+          font-size: 0.7em;
+          margin: 0.3em 0;
+        }
+
+        .reveal .resource-links {
+          margin-bottom: 0.6em;
+        }
+
+        .reveal .resource-links a {
+          display: inline-block;
+          padding: 0.3em 0.8em;
+          margin-right: 0.4em;
+          border: 2px solid #243746;
+          border-radius: 6px;
+          color: #243746 !important;
+          text-decoration: none;
+          font-size: 0.9em;
+        }
+
+        .reveal .resource-links a.primary {
+          background: #243746;
+          color: #F2C230 !important;
+        }
+
+        .reveal .resource-links a:hover {
+          background: #F2C230;
+          color: #243746 !important;
+        }
+
+        .reveal .resource-cover img {
+          display: block;
+          max-width: 100%;
+          max-height: 820px;
+          margin: auto;
+          object-fit: contain;
+        }
+        </style>
 ---
 
-## OPEN-HERIT resources
+## OPEN-HERIT resources {.resource-slide}
 
-### [1. Concepts and ideas](concepts.html){target="_self"}
+### 1. Concepts and ideas
+
 Heritage Digital Twins, evidence, provenance and semantic knowledge production.
 
-### [2. Working with Betwixt](betwixt.html){target="_self"}
+::: {.resource-links}
+[Tutorial](concepts.html){.primary target="_self"}
+[Working paper](https://zenodo.org/records/24562537)
+[Poster presentation](https://zenodo.org/records/22807042)
+[GitHub](https://github.com/dataobservatory-eu/open-herit)
+:::
+
+### 2. Working with Betwixt
+
 Review workflows, practical exercises and human review.
 
-### [3. Extending RETOLD](retold.html){target="_self"}
+::: {.resource-links}
+[Tutorial](betwixt.html){.primary target="_self"}
+[Working paper](https://zenodo.org/uploads/24682244)
+[GitHub](https://github.com/dataobservatory-eu/betwixt/)
+[Application](https://usebetwixt.com)
+[PDF](https://open-herit.eu/tutorials/betwixt/betwixt_digital_humanities_interfaces_20261130.pdf)
+:::
+
+### 3. Extending RETOLD
+
 The eight documentation forms and twelve methodological competency questions.
+
+::: {.resource-links}
+[Tutorial](retold.html){.primary target="_self"}
+[Working paper](https://open-herit.eu/tutorials/retold/)
+[GitHub](https://github.com/dataobservatory-eu/open-herit)
+[PDF](https://open-herit.eu/tutorials/retold/betwixt_retold_working_paper_20261130.pdf)
+:::
