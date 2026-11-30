@@ -10,5 +10,5 @@ listing:
   grid-columns: 2
   sort: false
   fields: [image, title]
-  image-height: 300px
+  image-height: 200px
 ---

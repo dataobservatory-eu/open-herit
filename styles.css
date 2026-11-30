@@ -1,29 +1,107 @@
-.navbar { min-height: 72px; }
-.navbar-brand { font-weight: 800; }
-.navbar-nav { gap: 1.4rem; }
+/* =========================================================
+   1. COLOUR PALETTE
+   ========================================================= */
+
+:root {
+  --herit-dark: #243746;
+  --herit-gold: #F2C230;
+  --herit-link: #D4A017;
+  --herit-border: #c5cdd3;
+}
+
+
+/* =========================================================
+   2. NAVIGATION
+   ========================================================= */
+
+.navbar {
+  min-height: 72px;
+}
+
+.navbar-brand {
+  font-weight: 800;
+}
+
+.navbar-nav {
+  gap: 1.4rem;
+}
+
 .navbar .nav-link.active,
 .navbar .nav-link:hover {
-  color: #F2C230 !important;
+  color: var(--herit-gold) !important;
 }
+
+
+/* =========================================================
+   3. LINKS AND INLINE CODE
+   ========================================================= */
+
 a {
-  color: #D4A017;
+  color: var(--herit-link);
 }
-/* Inline monospace text */
+
 :not(pre) > code {
-  color: #F2C230;
-  background-color: #243746;
+  color: var(--herit-gold);
+  background-color: var(--herit-dark);
   padding: 2px 5px;
   border-radius: 3px;
 }
-#listing-partners .card-img-top {
-  object-fit: contain;
-  padding: 20px;
+
+
+/* =========================================================
+   4. HOMEPAGE GRID
+   ========================================================= */
+
+#listing-listing {
+  max-width: 1000px;
+  margin: 0 auto;
 }
-.quarto-grid-item { border: 0 !important; }
+
+.quarto-grid-item {
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease,
+              border-color 0.25s ease;
+}
+
 .quarto-grid-item .card-img-top {
   border-radius: 8px;
   object-fit: cover;
-  border: 1px solid #c5cdd3;
+  border: 1px solid var(--herit-border);
   box-sizing: border-box;
+  transition: filter 0.3s ease;
 }
-.quarto-grid-item .card-title { font-weight: 600; }
+
+.quarto-grid-item .card-title {
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   5. GRID INTERACTION
+   ========================================================= */
+
+.quarto-grid-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(36, 55, 70, 0.18);
+  border-color: var(--herit-gold);
+}
+
+.quarto-grid-item:hover .card-img-top {
+  filter: brightness(1.08);
+}
+
+
+/* =========================================================
+   6. ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .quarto-grid-item,
+  .quarto-grid-item .card-img-top {
+    transition: none;
+  }
+
+  .quarto-grid-item:hover {
+    transform: none;
+  }
+}
