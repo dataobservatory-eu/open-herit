@@ -41,3 +41,5 @@ src/*.dll
 /.quarto/
 **/*.quarto_ipynb
 _site
+README_files
+README.html
