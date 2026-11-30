@@ -1,0 +1,13 @@
+---
+title: Partners
+description: Consortium partners and related projects
+image: partners.png
+page-layout: full
+listing:
+  contents: partners
+  type: grid
+  grid-columns: 2
+  sort: "order asc"
+  fields: [image, title, description]
+  image-height: 200px
+---

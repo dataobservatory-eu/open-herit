@@ -1,6 +1,7 @@
 ---
 title: EXARC
 description: Community Engagement
+image: exarc_logo.webp
 order: 1
 ---
 

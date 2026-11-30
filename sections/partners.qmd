@@ -1,10 +1,31 @@
 ---
 title: Partners
-description: Grid listing page
 image: partners.png
-listing:
-  contents: partners
-  type: grid
-  grid-columns: 3
-  sort: "order asc"
+page-layout: full
 ---
+
+## Consortium partners
+
+:::: {.columns}
+
+::: {.column width="50%"}
+![](partners/exarc_logo.png){height=100px}
+
+EXARC connects open-air museums and heritage professionals across Europe, bringing curatorial expertise, facilitating knowledge exchange, and supporting capacity building and engagement with the Cultural Heritage Cloud.
+
+:::
+
+::: {.column width="50%"}
+![](partners/reprex_logo.png){height=100px}
+
+Reprex supports the alignment of heritage documentation with European interoperability standards, providing expertise in semantic data modelling, digital twins, open-source technologies and practical digital skills development.
+
+:::
+
+::::
+
+## Related projects
+
+`FinFAIR`, another ECHOES-funded project, provides complementary technologies and open-air museum data developed by REPREX. OPEN-HERIT builds on these resources to support semantic interoperability, Heritage Digital Twins and the practical adoption of Cultural Heritage Cloud technologies by smaller heritage institutions.
+
+`RETOLD` provides the methodological foundations for OPEN-HERIT, building on its work in documenting historic buildings, traditional crafts and intangible cultural heritage in open-air museums. OPEN-HERIT extends these outcomes towards semantic interoperability and integration with the Cultural Heritage Cloud.

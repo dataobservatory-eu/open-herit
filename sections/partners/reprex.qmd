@@ -1,6 +1,7 @@
 ---
 title: REPREX
 description: Technical Expertise
+image: images/reprex_logo.png
 order: 2
 ---
 
