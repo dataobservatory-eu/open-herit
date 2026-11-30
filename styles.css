@@ -8,6 +8,13 @@
 a {
   color: #D4A017;
 }
+/* Inline monospace text */
+:not(pre) > code {
+  color: #F2C230;
+  background-color: #243746;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
 .quarto-grid-item { border: 0 !important; }
 .quarto-grid-item .card-img-top {
   border-radius: 8px;

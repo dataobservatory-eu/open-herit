@@ -16,12 +16,12 @@ website:
     left:
       - href: index.qmd
         text: Home
-      # - href: sections/about.qmd
-      #   text: About
       - href: sections/technology.qmd
         text: Resources
-      # - href: sections/partners.qmd
-      #   text: Partners
+      - href: sections/partners.qmd
+        text: Partners
+      - href: sections/about.qmd
+        text: About
 
 format:
   html:

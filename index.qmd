@@ -4,6 +4,8 @@ listing:
   contents:
     - sections/home.qmd
     - sections/technology.qmd
+    - sections/partners.qmd
+    - sections/about.qmd
   type: grid
   grid-columns: 2
   sort: false
