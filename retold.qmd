@@ -1,0 +1,709 @@
+---
+title: "Extending the RETOLD documentation methodology"
+subtitle: "Open knowledge and Heritage Digital Twins"
+author:
+  - name: "Daniel Antal"
+    orcid: 0000-0001-7513-6760
+    affiliations:
+      - name: Reprex
+        address: "Saturnusstraat 14"
+        city: The Hague
+        state: Zuid-Holland
+        country: The Netherlands
+        postal-code: "2516 AH"
+
+bibliography:
+  - bib/antal.bib
+  - bib/datagovernance.bib
+  - bib/datainteroperability.bib
+  - bib/datamodels.bib
+  - bib/digitaltwins.bib
+  - bib/eccch.bib
+  - bib/finnougric.bib
+  - bib/ISOdata.bib
+  - bib/ontologies.bib
+  - bib/reviewalgebra.bib
+
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    margin: 0
+    slide-number: true
+    transition: none
+    css: presentation_eadh.css
+
+editor: visual
+
+
+nocite: |
+  @antal_pigozne_2025, @fudss_2026, @antal_bounded_federation_2026,
+  @fscontext, @antal_betwixt_2026, @antal_review_algebra_2026, @antal_semantic_knowledge_production_2026, @iso_iec_30173_2023, @iso_iec_20924_2024,
+  @echoes_hdto_2026
+---
+
+# RETOLD and Heritage Digital Twins
+
+## The eight RETOLD documentation forms
+
+::::: columns
+::: {.column width="50%"}
+**The original building and its context**
+
+1.  Building summary
+2.  Documenter and building in the museum
+3.  Original building and source material
+4.  Original inhabitants, type and role
+5.  Additional information about the original building
+:::
+
+::: {.column width="50%"}
+**The building in the museum**
+
+6.  Basic facts about the museum building
+7.  Construction process
+8.  Technical description
+:::
+:::::
+
+RETOLD provides a coherent documentation narrative. How can we transform the knowledge produced through this narrative into a maintainable Heritage Digital Twin?
+
+## From building documentation to Heritage Digital Twins {.full-visual-no-title}
+
+![](https://media.images.opencollections.net/slide/EADH2026_delini_digital_twin.png)
+
+## What is a Heritage Digital Twin?
+
+> A **Heritage Digital Twin (HDT)** is an identifiable, composite and maintainable digital representation of a heritage entity that integrates digital representations of its tangible and intangible aspects with structured knowledge about its identity, properties, relationships, history and cultural context. It represents both the state of the heritage entity and the state of knowledge about it, allowing changes in either to be documented while preserving the provenance of the available knowledge.
+
+::: fragment
+**Two dimensions of change:**
+
+- Changes in the heritage entity.
+- Changes in our knowledge about the heritage entity.
+:::
+
+::: footer
+Working definition informed by ISO/IEC 30173:2023, ISO/IEC 20924:2024 and the Heritage Digital Twin Ontology.
+:::
+
+## The Heritage Digital Twin as an evolving knowledge environment {.full-visual-no-title}
+
+![](images/digital_twins/hdt-knowledge-environment.png)
+
+## What is a Heritage Digital Twin System?
+
+> A **Heritage Digital Twin System (HDTS)** is a methodological and technological environment that supports the creation, integration, examination, maintenance and application of Heritage Digital Twins. It provides the infrastructure, interfaces and computational services through which human and computational agents can produce, review, analyse, visualise and reuse heritage knowledge.
+
+::: fragment
+- The **digital twin** represents the heritage entity and our knowledge about it.
+- The **digital twin system** enables us to produce, maintain and use that representation.
+:::
+
+::: footer
+Working definition informed by ISO/IEC 30173:2023, ISO/IEC 20924:2024 and the Heritage Digital Twin Ontology.
+:::
+
+## Extending RETOLD with Betwixt
+
+| Component | Role |
+|------------------------------------|------------------------------------|
+| [RETOLD](https://retold.eu/) | How we document heritage buildings |
+| [Betwixt](https://usebetwixt.com/) | How we produce and review semantic knowledge |
+| [HDTO](https://github.com/ECHOES-ECCCH/HDTO-Heritage-Digital-Twin-Ontology/) | How we formally represent heritage knowledge |
+| Heritage Digital Twin | How we integrate and maintain knowledge about a heritage entity |
+| Heritage Digital Twin System | How we produce, maintain and apply digital twins |
+
+::: fragment
+**Semantic competency questions:** What knowledge must the digital twin represent?
+
+**Methodological competency questions:** What capabilities must the digital twin system provide?
+:::
+
+## A very small collection: Delini artefacts {.visual-caption}
+
+![](png/delini/delini_artefacts_example.png)
+
+::: slide-note
+**Our starting point**
+
+Three heritage artefacts and two documentary records.
+
+For now, we simply observe what we have.
+:::
+
+## Methodological competency questions
+
+The following twelve questions structure the tutorial and its evaluation of Betwixt. Existing examples illustrate individual capabilities; they do not establish full compliance with RETOLD.
+
+# CQ01: Familiar documentation sequence
+
+Can museum professionals follow the familiar RETOLD documentation sequence without working directly with ontologies or databases?
+
+## RETOLD form sequence in Betwixt
+
+<!-- TODO: develop this slide. -->
+
+# CQ02: Reuse existing documentation
+
+Can existing inventories, archival descriptions and documentary materials be reused without unnecessary manual re-entry?
+
+## Data and media curation {.visual-rightnote}
+
+::: visual
+![](images/wikimedia_assets/data_curation_workflow_en_4x3.png){fig-alt="Data and media curation"}
+:::
+
+::: rightnote
+- Multimodal data from private sources (text, tables, media files) → [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) → [Wikibase](https://www.mediawiki.org/wiki/Wikibase) → [Local Media](https://www.mediawiki.org/wiki/Extension:Wikibase_Local_Media) extension.
+- [Betwixt](https://usebetwixt.com/) → validatable, reproducible federation; [OpenRefine](https://openrefine.org/) → interactive processing of smaller tasks.
+- [Sampo-UI](https://seco.cs.aalto.fi/tools/sampo-ui/) semantic browser → dynamic, faceted, tabular review of collections organised as knowledge graphs.
+- The [CC (BY-SA)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) licence is not a starting assumption but the outcome of legal research.
+- Creative Commons licences cannot override the GDPR or personality rights.
+:::
+
+## Importing RETOLD inventories and archival descriptions
+
+<!-- TODO: develop this slide. -->
+
+## Our solution
+
+Our solutions work on private MediaWiki and Wikibase installations, Wikipedia, Wikidata and, to a limited extent, Commons.
+
+**Data management, input/output and cleaning**:
+
+- [Action API](https://www.mediawiki.org/wiki/API:Action_API) and our own open-source R scripts: more scalable and auditable.
+- [OpenRefine](https://openrefine.org/): a good interactive tool for smaller tasks, but automated validation and verification are difficult to implement.
+- **Shiny App**: We develop apps that run proven scripts through a simple user interface.
+
+**Organisation and review**
+
+- [Sampo-UI](https://seco.cs.aalto.fi/tools/sampo-ui/), see [finnougric.net/hu/](https://finnougric.net/hu/), grouping and batch review.
+- [Betwixt](https://usebetwixt.com/), our own application for bulk, validated federation and batch review of individual assertions.
+
+# CQ03: Documentary and represented entities
+
+Can documentary materials and represented heritage entities be examined together while preserving independent identities?
+
+## Representation and represented entity
+
+![](png/semantic_knowledge_production/fig-documentary-resource-instantiation.png)
+
+## Atomic semantic assertions
+
+An elementary semantic assertion can be represented as
+
+$$(s,p,v)$$
+
+where $s$ is a subject, $p$ a predicate, and $v$ an asserted value (measured coordinates here: `56°59'35.38"N, 24°15'23.25"E`) or related entity (`photo001.jpg` → `Photograph 1`).
+
+| subject            | predicate          | value                    |
+|--------------------|--------------------|--------------------------|
+| `P7101561.jpg`     | `instantiation_of` | `Photograph 1`           |
+| `Photograph 1`     | `depicts`          | `Delini farmhouse`       |
+| `Delini farmhouse` | `instance_of`      | `farmhouse`              |
+| `Delini farmhouse` | `coordinates`      | `56°59'35"N, 24°15'23"E` |
+
+# CQ04: Controlled terminology and fields
+
+Can controlled vocabularies, definitions and mandatory or optional fields support consistent documentation?
+
+## Exercise One {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_01.html">
+
+</iframe>
+:::
+
+::: rightnote
+<h3>Taxonomic classification</h3>
+
+Review the proposed classification of each entity.
+
+**1. Open the exercise**\
+[EADH Workshop — Exercise 1](https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_01.html)
+
+**2. Examine the evidence**\
+Use the image, description and available definition links to decide whether the proposed classification is appropriate.
+
+**3. Review the classification**\
+Keep the proposed class when it is correct, select another available class when necessary, or choose **Other…** to enter a different value. You may also **Defer** or **Reject** an assertion.
+
+**4. Save your work**\
+Save a **draft** when you have reviewed the candidate values.
+
+**Desktop app**\
+[Download Betwixt for Windows](https://usebetwixt.com/downloads/dist/betwixt%20Setup%201.0.0.exe)
+:::
+
+::: notes
+This first exercise focuses on one semantic operation only: taxonomic classification.
+
+The participants see a small subset of the Dēliņi dataset. Each subject has a proposed `instance_of` value. Most proposals are plausible, but one deliberate error has been introduced: the Dēliņi farmhouse is classified as a shirt rather than as a building.
+
+Do not reveal the error initially. Ask participants to use the evidence and definition links rather than simply scanning for an obviously unusual value.
+
+Point out that the dropdown represents a candidate range, not necessarily a closed vocabulary. **Other…** allows the reviewer to propose a value outside the supplied range.
+
+This is also the first opportunity to distinguish changing a candidate value from **Defer** and **Reject**. A correction says that another assertion should replace the proposal; rejection says that the proposed assertion should not be retained; deferral leaves the decision unresolved.
+
+Ask participants to save a draft rather than finalising the review. We will return to review states and finalisation later.
+:::
+
+## Mandatory and optional RETOLD fields
+
+<!-- TODO: develop this slide. -->
+
+# CQ05: Human review and correction
+
+Can documenters introduce knowledge, correct descriptions, reject assertions and defer judgements?
+
+## Exercise Two {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_02.html">
+
+</iframe>
+:::
+
+::: rightnote
+<h3>Parts and collections</h3>
+
+Review the proposed relationships between entities.
+
+**1. Open the exercise**\
+[EADH Workshop — Exercise 2](https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_02.html)
+
+**2. Examine the evidence**\
+Use the image, description and available definition links to understand how each entity relates to the others.
+
+**3. Review the relationships**\
+Decide whether an entity is physically or structurally **part of** another entity, or whether it belongs to a **curated collection**. Correct, defer or reject assertions where necessary.
+
+**4. Save your work**\
+Save a **draft** when you have reviewed the proposed relationships.
+:::
+
+::: notes
+This exercise introduces mereology and distinguishes part-whole relationships from curated collection membership.
+
+The selected examples include a farmhouse that is part of the Dēliņi farmstead, an archival record that is part of a record set, and a sash whose relationship to the Dēliņi material is curated rather than mereological.
+
+A deliberate error has been introduced for the sash: it is proposed as `part_of` the Dēliņi farmstead. Do not reveal the error initially. Ask participants to consider whether the relationship expresses physical or structural composition, or institutional curation and collection membership.
+
+Emphasise that two entities can be strongly associated without one being part of the other. `part_of` expresses a different semantic relationship from `curated_member_of`.
+
+The exercise also shows why choosing the correct predicate matters as much as choosing the correct value. A plausible object-value pair can still produce an incorrect assertion if the relationship itself is wrong.
+
+Ask participants to save a draft after reviewing the relationships. We will later use these examples when discussing atomic assertions and the distinction between domain semantics and contextual information.
+:::
+
+## From review to status
+
+The candidate and reviewed values are compared only after the human review.
+
+| What happened?                              | Review status    |
+|---------------------------------------------|------------------|
+| The row has not yet been finalised          | **pending**      |
+| The reviewer kept the proposed value        | **corroborated** |
+| The reviewer replaced it with another value | **corrected**    |
+| The reviewer deleted the proposed value     | **rejected**     |
+| No optional descriptive assertion was made  | **deferred**     |
+| The reviewer explicitly chose *Defer*       | **deferred**     |
+| The reviewer explicitly chose *Reject*      | **rejected**     |
+
+Explicit review decisions take precedence over the comparison of values.
+
+## Technical implementation: preparation {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/wikimedia_2026/udmurt_minta-adattabla.html">
+
+</iframe>
+:::
+
+::: rightnote
+**Click on the table!**
+
+Try editing the table on the left.
+
+- **Label, description:** The short label and description can be corrected.
+- **Alternative label, description:** The label and description can be translated or rephrased for another audience.
+- **Defer:** The reviewer, translator or editor cannot form an opinion on a data point.
+- **Reject:** The reviewer only knows that the data point is definitely incorrect.
+- **Other \[curator entered\]:** In some cases, the reviewer, curator or researcher can enter new data.
+:::
+
+# CQ06: Chained documentation
+
+Can documentation proceed from complex entities to constituent parts and associated objects with different descriptive fields?
+
+## Chained-long prototype: open assertions {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="delini-vertical-review-open-assertions.html">
+
+</iframe>
+:::
+
+::: rightnote
+Open the [vertical review prototype](delini-vertical-review-open-assertions.html). Examine the separate farmstead and building blocks, select a predicate and enter a value in an open assertion. Save a draft.
+
+This is a prototype, not a complete RETOLD implementation.
+:::
+
+## Farmstead, rooms and associated artefacts
+
+<!-- TODO: develop this slide. -->
+
+# CQ07: Extensible assertions
+
+Can new entities, relationships and descriptive variables be introduced without redesigning the framework?
+
+## Exercise Four {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_04.html">
+
+</iframe>
+:::
+
+::: rightnote
+<h3>Long-form assertions</h3>
+
+Review two proposed assertions about the Dēliņi farmhouse.
+
+**1. Open the exercise**\
+[EADH Workshop — Exercise 4](https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_04.html)
+
+**2. Examine the structure**\
+Unlike the previous exercise, the predicates are no longer separate columns. Each row contains a `predicate` and a `value`.
+
+**3. Review the assertions**\
+Review the proposed predicate and value in each row. Together with the subject, they form an atomic semantic assertion.
+
+**4. Save your work**\
+Save a **draft** when you have reviewed the proposed assertions.
+:::
+
+::: notes
+This exercise presents the same basic semantic information in long rather than wide form.
+
+There is only one subject, the Dēliņi farmhouse, but it appears in two rows. One row proposes `instance_of` with the value `building`; the other proposes `heritage_of` with the value `Livonians`.
+
+In the previous exercise, `instance_of` and `heritage_of` were separate columns. Here they become values of the `predicate` column, while `building` and `Livonians` become values of the `value` column.
+
+This makes the atomic structure explicit: each row can be read as a `subject`, `predicate`, `value` triple.
+
+Point out that long and wide representations do not necessarily express different knowledge. They can be different tabular projections of the same candidate assertions, chosen for different processing and review purposes.
+
+The contextual field `context_held_by` remains available to support interpretation, but it is not part of the `subject`, `predicate`, `value` assertion being reviewed.
+
+This prepares the transition from human-readable tabular review to the assertion-oriented representation used later for review states, provenance and RDF serialisation.
+:::
+
+## Registering new entities and relationships
+
+<!-- TODO: develop this slide. -->
+
+# CQ08: Revisiting entities
+
+Can the same entity be revisited through different sources or documentation stages without unnecessary duplication?
+
+## Revisiting the farmhouse through archival plans and photographs
+
+<!-- TODO: develop this slide. -->
+
+# CQ09: Provenance and record keeping
+
+Can provenance and documentation records be maintained without excessive administrative burden?
+
+## Provenance {.full-visual}
+
+![](png/prov/prov_delini.png)
+
+## Evidence and the subject / provenance
+
+![](png/semantic_knowledge_production/fig_minimal_provenance_review.png)
+
+## Documentation records and administrative burden
+
+<!-- TODO: develop this slide. -->
+
+## Facts and evidentiary sources {.full-visual}
+
+![](images/semantic-knowledge-production/fig_observation_and_review_activities.png){fig-alt="Observation and review activities" fig-align="center"}
+
+# CQ10: Continuity across contributors
+
+Can subsequent contributors continue documentation while preserving earlier knowledge and judgements?
+
+## Intermediate state {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/wikimedia_2026/udmurt_minta-adattabla_1-draft.html">
+
+</iframe>
+:::
+
+::: rightnote
+**Click on the table!**
+
+Try continuing work on a saved draft in the table on the left.
+
+- **Records can be approved individually:** In approved records, green indicates data ready for upload, yellow requires further review, and red indicates unusable data.
+- **Save draft:** Saving the table as a draft allows another contributor to join or the work to continue later.
+:::
+
+## Finalisation {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/wikimedia_2026/udmurt_minta-adattabla_1-finalised.html">
+
+</iframe>
+:::
+
+::: rightnote
+**Click on the table!**
+
+Explore a finalised data table on the left.
+
+- **Records can be approved individually:** The finalise button closes the review of the record.
+- **Close task:** Saving the entire table as final indicates that data upload or federation can begin.
+:::
+
+## Preserving successive contributors’ judgements
+
+<!-- TODO: develop this slide. -->
+
+# CQ11: Different audiences
+
+Can knowledge be reorganised for different audiences without repeating documentation?
+
+## Exercise Five {.html-frame-rightnote}
+
+::: html-embed
+<iframe src="https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_05.html">
+
+</iframe>
+:::
+
+::: rightnote
+<h3>Translation review</h3>
+
+Create and review alternative labels and descriptions in your own language.
+
+**1. Open the exercise**\
+[EADH Workshop — Exercise 5](https://usebetwixt.com/examples/EADH2026/EADH_workshop_exercise_05.html)
+
+**2. Translate the descriptions**\
+Use Google Translate to translate the supplied English descriptions into your mother tongue and paste the results into the alternative descriptions.
+
+**3. Add alternative labels**\
+Give each object a meaningful short label in the same language.
+
+**4. Review the translations**\
+Read the machine-generated translations critically and correct them where necessary.
+
+**5. Save your work**\
+Save a **draft** when you are satisfied with your alternative labels and descriptions.
+:::
+
+::: notes
+This exercise moves from semantic assertions to natural-language expressions. Participants work with six different objects and create alternative labels and descriptions in their own language.
+
+Ask participants first to use Google Translate rather than translating the descriptions themselves. The machine-generated text is deliberately treated as a proposal that requires human review.
+
+The existing English label and description provide the source material. Participants paste the machine translation into `alternative_description` and create a concise `alternative_label` in the same language.
+
+Unlike the semantic candidate columns in the previous exercises, `alternative_label` and `alternative_description` are descriptive review fields. They are not controlled selections from a candidate range and they do not require vocabulary definitions.
+
+The important point is that human-in-the-loop review is not limited to ontology or knowledge-graph assertions. Natural-language expressions generated by an automated agent can also enter the workflow as proposals that a competent human reviews and corrects.
+
+Encourage participants to look for errors that are easy for a fluent speaker to recognise but difficult to detect mechanically: awkward terminology, incorrect interpretation of compound object names, inappropriate word choice and descriptions that are grammatically acceptable but misleading in the heritage context.
+
+This exercise prepares the discussion of agency: Google Translate acts as a simple external AI agent producing candidate expressions, while responsibility for accepting or correcting those expressions remains with the human reviewer.
+:::
+
+## Content exchange between institutions
+
+![Rights-managed artefact photographs arranged in a gallery, with catalogue text still in development but not community-edited.](images/wikimuseum/wikimusuem_mari_traditional_clothing_5x1_en.png){fig-alt="Rights-managed artefact photographs arranged in a gallery, with catalogue text still in development but not community-edited." fig-align="center"}
+
+**We can add value for GLAM institutions by providing a secure, open environment for cost-effective planning of inter-institutional or online exhibitions.**
+
+- Materials from small GLAM institutions and smaller communities dispersed across countries will rarely be seen together in physical exhibitions, given the enormous costs of organisation, transport and insurance.
+
+- The [Livonian](https://et.wikipedia.org/wiki/Vikipeedia:GLAM/Traditional_Livonian_Clothing) exhibition on the [Wikimedia Eesti GLAM page](https://et.wikipedia.org/wiki/Vikipeedia:GLAM) brings together the most comprehensive collection of Livonian traditional clothing to date.
+
+## RETOLD audience-specific projections
+
+<!-- TODO: develop this slide. -->
+
+## Content exchange with us
+
+![Rights-managed artefact photographs arranged in a gallery, for example with the original exhibition catalogue text.](images/wikimuseum/wikimusuem_livonian_traditional_clothing_5x1_en.png){fig-alt="Rights-managed artefact photographs arranged in a gallery, for example with the original exhibition catalogue text." fig-align="center"}
+
+**For GLAM institutions, it is important to clarify the boundaries of responsibility and keep a record of what they have handed over accessible.**
+
+- The [Wikimedia Eesti GLAM page](https://et.wikipedia.org/wiki/Vikipeedia:GLAM) is a meta-page on public Wikipedia that is not community-editable; examples: [Livonian](https://et.wikipedia.org/wiki/Vikipeedia:GLAM/Traditional_Livonian_Clothing) and [Mari](https://et.wikipedia.org/wiki/Vikipeedia:GLAM/Traditional_Mari_Clothing_in_the_Collection_of_the_Estonian_National_Museum/Introduction) exhibitions.
+
+- Alternatively, we keep images, data and text on a private MediaWiki installation while collaboratively organising or translating an exhibition. Example: [GLAM: Traditional Livonian Clothing](https://reprexbase.eu/fu/GLAM:_Traditional_Livonian_Clothing).
+
+## Local rules facilitating data exchange {.visual-rightnote}
+
+::: visual
+<img src="images/wikimedia_assets/data_exchange_friendly_rules_en_4x3.png" alt="Local rules facilitating data exchange"/>
+:::
+
+::: rightnote
+- Reprex maintains its own [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) → [Wikibase](https://www.mediawiki.org/wiki/Wikibase) → [Local Media](https://www.mediawiki.org/wiki/Extension:Wikibase_Local_Media) installations.
+- Stricter curation rules than Wikimedia, MaNDA or Europeana regarding copyright, personality rights and Indigenous community rights.
+- For endangered minorities, such as the Sámi, [CC (BY-SA)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) is not appropriate.
+- We can make more materials visible, some of which can be referenced on Wikimedia.
+- The [CC (BY-SA)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) licence is not a starting assumption: the intermediary platform enables us to investigate and record the legal facts that ultimately allow licensing.
+:::
+
+# CQ12: Interoperable Heritage Digital Twins
+
+Can knowledge be incorporated into an interoperable, maintainable Heritage Digital Twin?
+
+## What exactly are we trying to build? {.visual-rightnote}
+
+::: visual
+![](https://media.images.opencollections.net/slide/EADH2026_delini_digital_twin.png)
+:::
+
+::: rightnote
+<h3>Heritage Digital Twin</h3>
+
+A maintained, inspectable state of warranted knowledge about a heritage entity, explicitly connected to its evidence and to the processes through which that knowledge was established.
+
+**Linguistic warrant**\
+Connects terms across languages and collections.
+
+**Evidential warrant**\
+Connects evidence to claims about the heritage entity.
+
+**Competency warrant**\
+Records the professional judgement needed to establish claims.
+:::
+
+## Knowledge sharing: bounded federation {.visual-rightnote}
+
+::: visual
+![](png/bounded_federation/pragmatic-competence-boundary_v2.png)
+:::
+
+::: rightnote
+<h3>Bounded federation</h3>
+
+Federation is defined relative to a pragmatic purpose and a set of competency questions.
+
+Only candidate assertions within the federation boundary are reviewed for exchange.
+:::
+
+## Mappings are also claims
+
+To exchange the assertion we need three correspondences:
+
+|           | FUDSS | Wikidata |
+|-----------|-------|----------|
+| subject   | Q5613 | Q83326   |
+| predicate | P14   | P31      |
+| value     | Q6    | Q5       |
+
+These mappings should not simply be hidden in transformation code.
+
+They can themselves be proposed, **reviewed**, corrected, rejected or deferred.
+
+## Maintaining the RETOLD Heritage Digital Twin
+
+<!-- TODO: develop this slide. -->
+
+## Bounded federation {.full-visual}
+
+![](images/wikimedia_assets/bounded_federation_en.jpg){fig-alt="Data and media curation: overview" fig-align="center"}
+
+# Evaluation
+
+## Competency questions: demonstrated, prototype and outstanding capabilities
+
+<!-- TODO: develop this slide. -->
+
+# Frequently asked questions (FAQ)
+
+## Can I work in Excel?
+
+**Yes. Excel can remain part of your everyday documentation workflow.**
+
+- Prepare documentation using Excel templates.
+- Import existing inventories and candidate datasets.
+- Examine, correct and supplement knowledge in the Betwixt review interface.
+- Export the reviewed data back to Excel.
+
+::: fragment
+**Excel is a supported working and exchange format, not a restriction on how the resulting knowledge can be represented or reused.**
+:::
+
+## Can I work with CIDOC CRM?
+
+**Yes. Betwixt is not restricted to a particular ontology.**
+
+- Collect statements using CIDOC CRM classes and properties.
+- Work with the Heritage Digital Twin Ontology, which builds upon CIDOC CRM.
+- Use controlled vocabularies and human-readable definitions.
+- Connect simpler statements into more complex semantic descriptions.
+
+::: fragment
+There is a deliberate trade-off between the complexity of semantic expression and the complexity of the user interface.
+
+**Semantic interoperability does not require the documentation interface to reproduce the full expressive complexity of the underlying ontology.**
+:::
+
+## Do I need to understand ontologies?
+
+**No. The documentation interface can guide you through the relevant concepts and relationships.**
+
+- Work with familiar heritage terminology.
+- Consult definitions when necessary.
+- Select from controlled alternatives.
+- Examine documentary materials alongside candidate knowledge.
+
+The underlying semantic complexity can be managed by the documentation system and its designers.
+
+## Do I need to replace my existing collection management system?
+
+**Not necessarily.**
+
+Betwixt is designed to complement existing documentation and collection management workflows.
+
+Existing inventories, archival descriptions and documentary materials can provide inputs for semantic knowledge production.
+
+The resulting knowledge can be exchanged with other systems through appropriate mappings and data transformations.
+
+## Do I need to document everything again?
+
+**No. Existing documentation is a starting point for knowledge production.**
+
+- Reuse existing inventories and descriptions.
+- Introduce previously documented knowledge as candidate assertions.
+- Concentrate human effort on examination, correction and supplementation.
+- Preserve the provenance of the existing and newly produced knowledge.
+
+## Can I continue the documentation later?
+
+**Yes. Documentation does not have to be completed in a single session.**
+
+Knowledge can be examined, supplemented and corrected through successive documentation and review activities.
+
+The objective is to preserve the contributions and judgements of successive documenters, including future generations of museum professionals. \# References
+
+## Resources
+
+[Return to resource overview](resources-slides.html){target="_self"}
+
+## References {.smaller}
+
+::: {#refs}
+:::

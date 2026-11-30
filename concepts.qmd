@@ -1,0 +1,316 @@
+---
+title: "Concepts and ideas"
+subtitle: "Human-in-the-Loop Semantic Knowledge Production from Documentary Evidence"
+author:
+  - Daniel Antal
+  - Anna Márta Mester
+  - Ieva Pigozne
+
+bibliography:
+  - bib/antal.bib
+  - bib/datagovernance.bib
+  - bib/datainteroperability.bib
+  - bib/datamodels.bib
+  - bib/eccch.bib
+  - bib/finnougric.bib
+  - bib/ISOdata.bib
+  - bib/reviewalgebra.bib
+
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    margin: 0
+    slide-number: true
+    transition: none
+    css: presentation_07.css
+
+editor: visual
+
+
+nocite: |
+  @antal_pigozne_2025, @fudss_2026, @antal_bounded_federation_2026, 
+  @fscontext, @antal_betwixt_2026, @antal_review_algebra_2026, antal_semantic_knowledge_production_2026
+---
+
+## What is a Heritage Digital Twin?
+
+> A **Heritage Digital Twin (HDT)** is an identifiable, composite and maintainable digital representation of a heritage entity that integrates digital representations of its tangible and intangible aspects with structured knowledge about its identity, properties, relationships, history and cultural context. It represents both the state of the heritage entity and the state of knowledge about it, allowing changes in either to be documented while preserving the provenance of the available knowledge.
+
+::: fragment
+**Two dimensions of change:**
+
+- Changes in the heritage entity.
+- Changes in our knowledge about the heritage entity.
+:::
+
+::: footer
+Working definition informed by ISO/IEC 30173:2023, ISO/IEC 20924:2024 and the Heritage Digital Twin Ontology.
+:::
+
+## The Heritage Digital Twin as an evolving knowledge environment {.full-visual-no-title}
+
+![](images/digital_twins/hdt-knowledge-environment.png)
+
+## What is a Heritage Digital Twin System?
+
+> A **Heritage Digital Twin System (HDTS)** is a methodological and technological environment that supports the creation, integration, examination, maintenance and application of Heritage Digital Twins. It provides the infrastructure, interfaces and computational services through which human and computational agents can produce, review, analyse, visualise and reuse heritage knowledge.
+
+::: fragment
+- The **digital twin** represents the heritage entity and our knowledge about it.
+- The **digital twin system** enables us to produce, maintain and use that representation.
+:::
+
+::: footer
+Working definition informed by ISO/IEC 30173:2023, ISO/IEC 20924:2024 and the Heritage Digital Twin Ontology.
+:::
+
+## What is a Heritage Digital Twin {.full-visual-no-title}
+
+![](https://media.images.opencollections.net/slide/EADH2026_delini_digital_twin.png)
+
+## A very small collection: Delini artefacts {.visual-caption}
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/delini/delini_artefacts_example.png)
+
+::: slide-note
+### Our starting point
+
+Three heritage artefacts and two documentary records.
+
+For now, we simply observe what we have.
+:::
+
+# From observations to knowledge
+
+## Informative data and usable knowledge {.full-visual}
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/delini_knowledge_triangle.png)
+
+## Atomic semantic assertions
+
+An elementary semantic assertion can be represented as
+
+$$(s,p,v)$$
+
+where $s$ is a subject, $p$ a predicate, and $v$ an asserted value (measured coordinates here: `56°59'35.38"N, 24°15'23.25"E`) or related entity (`photo001.jpg` → `Photograph 1`).
+
+| subject            | predicate          | value                    |
+|--------------------|--------------------|--------------------------|
+| `P7101561.jpg`     | `instantiation_of` | `Photograph 1`           |
+| `Photograph 1`     | `depicts`          | `Delini farmhouse`       |
+| `Delini farmhouse` | `instance_of`      | `farmhouse`              |
+| `Delini farmhouse` | `coordinates`      | `56°59'35"N, 24°15'23"E` |
+
+## Generative AI
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/digital_twin_flowchart_vertical.png)
+
+## Discussion of agency and human control
+
+# Provenance
+
+## Provenance {.full-visual}
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/prov/prov_delini.png)
+
+# Representation and represented entity
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig-documentary-resource-instantiation.png)
+
+## What is evidence?
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig_evidence_review_activity_flowchart.png)
+
+## Evidence and the subject / provenance
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig_minimal_provenance_review.png)
+
+## Filesystem observations
+
+A digital file is also an observed entity.
+
+`fscontext` records the filesystem context in which a file was observed:
+
+- file name and path
+- size and modification time
+- media type
+- checksum / content identity
+
+The observation does not claim what the file **means**.
+
+It establishes which digital object was available to the knowledge-production process at a particular point in time.
+
+## fscontext
+
+![](images/clipboard-1076991264.png)
+
+## A preserved web resource {.visual-rightnote}
+
+::: visual
+![](images/clipboard-4249978688.png)
+:::
+
+::: rightnote
+<h3>Preserving an observation</h3>
+
+A URL tells us **where** we found something.
+
+It does not preserve **what we saw**.
+
+A WACZ capture preserves the web resource as it was observed, including its content and capture context.
+
+The preserved resource can therefore become part of the **evidence trail**.
+:::
+
+::: notes
+This is a preserved web resource opened from a WACZ archive in ArchiveWeb.page.
+
+The distinction is important: a URL is a reference to a location on the web. The resource available at that location can subsequently change or disappear.
+
+For semantic knowledge production, we may need to preserve the resource that was actually available when an assertion was created or reviewed.
+
+The WACZ capture gives us a preserved observation of that resource. It can include the retrieved content and embedded resources together with information about the web capture.
+
+This does not make the preserved page true, nor does it automatically make everything on the page evidence. It gives us a stable digital object that can be referred to when documenting what a reviewer was able to inspect.
+
+This extends the same principle introduced with filesystem observations: preserve the observation first; interpretation and evidential use come later.
+:::
+
+## What evidence was observed with what kind of competenece?
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig_observation_and_review_activities.png)
+
+# Normative Plane
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig_normative_plane.png)
+
+::: notes
+needs to change
+:::
+
+## Modelling governance
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig_semantic_production-relation_table.png)
+
+## Authorship & other personal rights
+
+A representation is not only **about something**. It is also **made by someone, under particular conditions**.
+
+Once a representation may be published or reused, new questions appear:
+
+**Who created it?** → authorship and attribution: in Europe, authors have rights concerning attribution, remuneration and the publication of their works.
+
+**Under what conditions may it be reused?** → copyright and licensing.
+
+**Who or what is represented in it?** → personality, privacy and consent; a CC BY licence on the representation may not be enough.
+
+These are different assertions. They may require **different evidence** and may lead to **different review decisions**. Copyright, and related rights for sound and audiovisual recordings, concern rights in the representation. But the rights or legitimate interests associated with represented persons—and, in some jurisdictions, restrictions concerning represented works or objects, such as freedom-of-panorama rules—may also need to be considered together with the rights governing the representing medium.
+
+::: notes
+Up to this point, the exercises have concentrated mainly on the semantic plane: what an entity is, how entities relate to one another, and how a representation relates to what it represents.
+
+We now move into the normative plane.
+
+The important transition is that a digital representation does not become reusable merely because we have described it correctly. It was created by someone, it may be governed by copyright or licensing conditions, and it may depict people whose interests are independent of the copyright in the photograph.
+
+These questions should not be collapsed into a single field such as "rights cleared" or "open".
+
+The creator of a photograph is one assertion. The licence under which the photograph is made available is another. Whether recognisable people are depicted is another. Their identity and whether they may still be alive introduce further assertions.
+
+The represented entity can matter as well. A photograph may itself be openly licensed while the work, person, building or other subject represented in it introduces additional rights or restrictions. This is why the rights governing the representation and those associated with what is represented need to remain distinguishable.
+
+These assertions can also depend on different evidence. A museum record may support authorship or licensing information. A photograph itself may show that people are present. Identification may depend on catalogue documentation or contextual knowledge. Consent may require yet another document.
+
+The next two exercises introduce this incrementally. Exercise Seven starts with the comparatively familiar questions of authorship and reuse rights. Exercise Eight then shows why resolving copyright is not necessarily the end of the normative review: the content of the representation itself may introduce questions concerning identifiable persons.
+:::
+
+# Summary: Semantic Knowledge Production
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/delini/delini_flowchart_1.png)
+
+## What exactly are we trying to build? {.visual-rightnote}
+
+::: visual
+![](https://media.images.opencollections.net/slide/EADH2026_delini_digital_twin.png)
+:::
+
+::: rightnote
+<h3>Heritage Digital Twin</h3>
+
+A maintained, inspectable state of warranted knowledge about a heritage entity, explicitly connected to its evidence and to the processes through which that knowledge was established.
+
+**Linguistic warrant**\
+Connects terms across languages and collections.
+
+**Evidential warrant**\
+Connects evidence to claims about the heritage entity.
+
+**Competency warrant**\
+Records the professional judgement needed to establish claims.
+:::
+
+## Four planes of knowledge production {.full-visual}
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/semantic_knowledge_production/fig_antal_semantic_knowledge_production_from_review_to_inference_v2.png)
+
+## Knowledge sharing: bounded federation {.visual-rightnote}
+
+::: visual
+![](https://downloads.reprex.nl/2026/eadh2026/png/bounded_federation/pragmatic-competence-boundary_v2.png)
+:::
+
+::: rightnote
+<h3>Bounded federation</h3>
+
+Federation is defined relative to a pragmatic purpose and a set of competency questions.
+
+Only candidate assertions within the federation boundary are reviewed for exchange.
+:::
+
+## Sharing knowledge without sharing an ontology
+
+Two knowledge graphs may express the same proposition using different identifiers and vocabularies.
+
+**FUDSS**
+
+`Q5613  P14  Q6`
+
+**Wikidata**
+
+`Q83326  P31  Q5`
+
+Both express:
+
+**Béla Bartók → instance of → human**
+
+But all three semantic components differ.
+
+## Mappings are also claims
+
+To exchange the assertion we need three correspondences:
+
+|           | FUDSS | Wikidata |
+|-----------|-------|----------|
+| subject   | Q5613 | Q83326   |
+| predicate | P14   | P31      |
+| value     | Q6    | Q5       |
+
+These mappings should not simply be hidden in transformation code.
+
+They can themselves be proposed, **reviewed**, corrected, rejected or deferred.
+
+## Resources
+
+[Return to resource overview](resources-slides.html){target="_self"}
+
+# References
+
+## References {.smaller}
+
+::: {#refs}
+:::
+
+## Contact {.full-visual-no-title}
+
+![](https://downloads.reprex.nl/2026/eadh2026/png/slides/D_Antal_thank_you.png)

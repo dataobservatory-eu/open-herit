@@ -1,0 +1,20 @@
+---
+title: Resources
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    title-slide: false
+    slide-number: false
+---
+
+## OPEN-HERIT resources
+
+### [1. Concepts and ideas](concepts.html){target="_self"}
+Heritage Digital Twins, evidence, provenance and semantic knowledge production.
+
+### [2. Working with Betwixt](betwixt.html){target="_self"}
+Review workflows, practical exercises and human review.
+
+### [3. Extending RETOLD](retold.html){target="_self"}
+The eight documentation forms and twelve methodological competency questions.
