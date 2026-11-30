@@ -1,0 +1,10 @@
+---
+title: OPEN-HERIT
+format:
+  revealjs:
+    css: presentation.css
+---
+
+## Presentation template
+
+Replace this sample slide with your presentation.
