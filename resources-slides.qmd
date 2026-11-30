@@ -77,9 +77,9 @@ Review workflows, practical exercises and human review.
 
 ::: {.resource-links}
 [Tutorial](betwixt.html){.primary target="_self"}
-[Working paper](https://zenodo.org/uploads/24682244)
+[Working paper](https://open-herit.eu/tutorials/betwixt/)
 [GitHub](https://github.com/dataobservatory-eu/betwixt/){.primary target="_blank"}
-[Application](https://usebetwixt.com){.primary target="_blank"}
+[Application](https://usebetwixt.com/){.primary target="_blank"}
 [PDF](https://open-herit.eu/tutorials/betwixt/betwixt_digital_humanities_interfaces_20261130.pdf){.primary target="_blank"}
 :::
 
