@@ -1,0 +1,10 @@
+---
+title: Partners
+description: Grid listing page
+image: partners.svg
+listing:
+  contents: partners
+  type: grid
+  grid-columns: 3
+  sort: "order asc"
+---

@@ -1,0 +1,10 @@
+---
+title: About
+description: Trestles template
+image: about.svg
+about:
+  template: trestles
+  image: about.svg
+---
+
+Describe the project here.

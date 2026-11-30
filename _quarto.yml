@@ -4,6 +4,8 @@ project:
     - "*.qmd"
     - "sections/*.qmd"
     - "sections/partners/*.qmd"
+  resources:
+    - "images/**"
 
 website:
   title: OPEN-HERIT

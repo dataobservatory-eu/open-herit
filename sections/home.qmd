@@ -1,0 +1,12 @@
+---
+title: Home
+title-block: false
+image: open-herit_1.jpg
+about:
+  template: broadside
+  image: home.svg
+---
+
+`OPEN-HERIT` is a capacity-building initiative designed to help small and medium-sized cultural heritage institutions, particularly open-air museums and regional heritage organisations, engage with the Cultural Heritage Cloud being developed by [ECHOES](https://www.echoes-eccch.eu/) (European Collaborative Cloud for Cultural Heritage, ECCCH). Building on the outcomes of the earlier RETOLD project, and REPREX's technology and open-air museum data developed in `FinFAIR`, another ECHOES project, OPEN-HERIT addresses a significant gap: while many institutions already document historic buildings, traditional crafts, cultural landscapes, intangible heritage, and other heritage assets, they often lack the technical knowledge and organisational capacity needed to align their existing documentation practices with emerging European digital infrastructures, semantic standards, and interoperability frameworks.
+
+Led by [EXARC](https://retold.eu/eccch/open-herit) in a Consortium with  [REPREX](https://reprex.nl/) and sectoral outreach through AEOM and EXARC.

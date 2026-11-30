@@ -1,0 +1,17 @@
+---
+title: Resources
+page-layout: custom
+---
+
+<style>
+#title-block-header {
+  display: none !important;
+}
+</style>
+
+<iframe
+  src="../resources-slides.html"
+  title="OPEN-HERIT learning resources"
+  style="display:block; width:95%; height:85vh; border:0; margin:auto;"
+  allowfullscreen>
+</iframe>

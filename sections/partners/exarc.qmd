@@ -1,0 +1,7 @@
+---
+title: EXARC
+description: Community Engagement
+order: 1
+---
+
+EXARC connects open-air museums and heritage professionals across Europe, bringing curatorial expertise, facilitating knowledge exchange, and supporting capacity building and engagement with the Cultural Heritage Cloud.
