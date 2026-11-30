@@ -1,0 +1,12 @@
+---
+page-layout: full
+listing:
+  contents:
+    - sections/home.qmd
+    - sections/technology.qmd
+  type: grid
+  grid-columns: 2
+  sort: false
+  fields: [image, title]
+  image-height: 300px
+---
