@@ -92,4 +92,5 @@ The eight documentation forms and twelve methodological competency questions.
 [Working paper](https://open-herit.eu/tutorials/retold/)
 [GitHub](https://github.com/dataobservatory-eu/open-herit){.primary target="_blank"}
 [PDF](https://open-herit.eu/tutorials/retold/betwixt_retold_working_paper_20261130.pdf){.primary target="_blank"}
+[Input form](https://usebetwixt.com/examples/chained-long/delini-vertical-farmstead-farmhouse-bed.html){.primary target="_blank"}
 :::
